@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>AH策略洞察工坊</title>
+    <link href="https://amberh-note.github.io/feed.xml" rel="self" />
+    <link href="https://amberh-note.github.io" />
+    <updated>2026-07-25T14:01:37+08:00</updated>
+    <author>
+        <name>Amber Hsiao</name>
+    </author>
+    <id>https://amberh-note.github.io</id>
+
+    <entry>
+        <title>顧客旅程地圖完整教學：從理想到真實，畫出最關鍵的顧客體驗</title>
+        <author>
+            <name>Amber Hsiao</name>
+        </author>
+        <link href="https://amberh-note.github.io/gu-ke-lu-cheng-di-tu-wan-zheng-jiao-xuecong-li-xiang-dao-zhen-shihua-chu-zui-guan-jian-de-gu-ke-ti-yan.html"/>
+        <id>https://amberh-note.github.io/gu-ke-lu-cheng-di-tu-wan-zheng-jiao-xuecong-li-xiang-dao-zhen-shihua-chu-zui-guan-jian-de-gu-ke-ti-yan.html</id>
+
+        <updated>2025-10-21T13:54:00+08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <p><!-- obsidian --></p>
+<p>你知道客人是怎麼知道你的嗎？你知道你跟客人的哪個接觸點，是讓客人決定買你的關鍵嗎？顧客旅程地圖，能夠幫你釐清答案。</p>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p><!-- obsidian --></p>
+<p>你知道客人是怎麼知道你的嗎？你知道你跟客人的哪個接觸點，是讓客人決定買你的關鍵嗎？顧客旅程地圖，能夠幫你釐清答案。</p>
+
+<div class="post__toc">
+<h3>Table of Contents</h3>
+<ul>
+<li><a href="#mcetoc_1jubtqgcu6u">顧客旅程地圖是什麼</a></li>
+<li><a href="#mcetoc_1jubtqgcu6v">顧客旅程地圖的主要組成</a>
+<ul>
+<li><a href="#mcetoc_1jubtqgcu70">1. Persona 顧客輪廓</a></li>
+<li><a href="#mcetoc_1jubtqgcu71">2. 旅程階段 (Stages / Phases) </a></li>
+<li><a href="#mcetoc_1jubtqgcu72">3. 接觸點 (Touchpoints) </a></li>
+<li><a href="#mcetoc_1jubtqgcu73">4. 顧客行為 (Customer Actions) </a></li>
+<li><a href="#mcetoc_1jubtqgcu74">5. 顧客想法與感受 (Thoughts &amp; Emotions) </a></li>
+<li><a href="#mcetoc_1jubtqgcu75">6. 痛點 (Pain Points) </a></li>
+</ul>
+</li>
+<li><a href="#mcetoc_1jubtqgcu76">為什麼顧客旅程地圖重要</a></li>
+<li><a href="#mcetoc_1jubtqgcu77">顧客旅程地圖怎麼做</a>
+<ul>
+<li><a href="#mcetoc_1jubtqgcu78">理想中的顧客旅程地圖：行銷策略檢視</a></li>
+<li><a href="#mcetoc_1jubtqgcu79">實際的顧客旅程地圖：傾聽顧客的真實聲音</a></li>
+</ul>
+</li>
+<li><a href="#mcetoc_1jubtqgcu7a">畫顧客旅程地圖的注意事項</a>
+<ul>
+<li><a href="#mcetoc_1jubtqgcu7b">理想地圖、真實地圖都要畫</a></li>
+<li><a href="#mcetoc_1jubtqgcu7c">定期更新地圖</a></li>
+<li><a href="#mcetoc_1jubtqgcu7d">找出顧客「峰值體驗」</a></li>
+</ul>
+</li>
+<li><a href="#mcetoc_1jubtqgcu7e">結語：透過顧客旅程地圖，檢視品牌跟客人的互動</a></li>
+</ul>
+</div>
+<h2 id="mcetoc_1jubtqgcu6u" data-heading="顧客旅程地圖是什麼">顧客旅程地圖是什麼</h2>
+<p>顧客旅程地圖 (Customer Journey Map) 是指，將客人從認識品牌、產生興趣、到最後決定購買產品的整個過程，畫成一張階段性的地圖。</p>
+<p>這張地圖會明確標示出，顧客在每個階段的具體行動、透過哪些管道接觸你的品牌，以及在這個過程中的情緒和感受。你可以想像成一場旅行：</p>
+<ul>
+<li>顧客是旅人</li>
+<li>你的品牌是一個風景區</li>
+<li>顧客在旅途中會不時駐足、停靠</li>
+<li>心情會有起伏變化，有時開心、有時不太滿意</li>
+</ul>
+<h2 id="mcetoc_1jubtqgcu6v" data-heading="顧客旅程地圖的主要組成">顧客旅程地圖的主要組成</h2>
+<h3 id="mcetoc_1jubtqgcu70" data-heading="**1. Persona 顧客輪廓**"><strong>1. Persona 顧客輪廓</strong></h3>
+<p>出去玩時，長輩喜歡的景點跟小孩喜歡的景點，可能完全不一樣。顧客旅程地圖也是如此，不同的客人，會有不同的接觸點、不同的感受。</p>
+<p>所以在畫顧客旅程地圖時，記得先想好一個前提－－這張地圖是為哪一類客人設計的？ 可以試著描述他的年齡、性別、職業、消費習慣、需求和目標，設定好顧客輪廓 (Persona)。</p>
+<p>這樣做的目的是，讓團隊能聚焦在特定族群的實際體驗，畫出更精準的顧客旅程圖，而不是模糊的「全部顧客」。</p>
+<h3 id="mcetoc_1jubtqgcu71" data-heading="**2. 旅程階段 (Stages / Phases) **"><strong>2. 旅程階段 (Stages / Phases) </strong></h3>
+<p>客人從第一次接觸品牌到成為忠實客戶，會經過幾個主要階段：</p>
+<ul>
+<li>認知 (Awareness)</li>
+<li>考慮 (Consideration)</li>
+<li>購買 (Purchase)</li>
+<li>使用 (Usage)</li>
+<li>回購 (Retention &amp; Advocacy)</li>
+</ul>
+<p>這些階段，能幫助我們更清楚劃分不同時期的顧客需求與行為。</p>
+<h3 id="mcetoc_1jubtqgcu72" data-heading="**3. 接觸點 (Touchpoints) **"><strong>3. 接觸點 (Touchpoints) </strong></h3>
+<p>指顧客在不同階段與品牌互動的接觸點，例如：</p>
+<p><strong>線上</strong>：官網、網路廣告、社群平台、電商平台 <strong>線下</strong>：門市、活動現場、公車廣告</p>
+<h3 id="mcetoc_1jubtqgcu73" data-heading="**4. 顧客行為 (Customer Actions) **"><strong>4. 顧客行為 (Customer Actions) </strong></h3>
+<p>顧客在該階段會做的實際動作，例如：</p>
+<ul>
+<li>上網搜尋評價</li>
+<li>比較不同品牌價格</li>
+<li>試用產品</li>
+<li>問客服問題</li>
+<li>下單購買</li>
+<li>在社群分享心得</li>
+</ul>
+<h3 id="mcetoc_1jubtqgcu74" data-heading="**5. 顧客想法與感受 (Thoughts &amp; Emotions) **"><strong>5. 顧客想法與感受 (Thoughts &amp; Emotions) </strong></h3>
+<p>顧客在每個階段的心理狀態與情緒變化，可能是：興奮、猶豫、疑惑、滿意、失望。 這些情緒可以用文字描述，也能用情緒曲線 (Emotion Curve) 來視覺化呈現。</p>
+<h3 id="mcetoc_1jubtqgcu75" data-heading="**6. 痛點 (Pain Points) **"><strong>6. 痛點 (Pain Points) </strong></h3>
+<p>顧客在過程中遇到的阻礙、疑慮，以及期望被滿足的需求，例如找不到完整的產品成分、退貨流程太複雜等。</p>
+<h2 id="mcetoc_1jubtqgcu76" data-heading="為什麼顧客旅程地圖重要">為什麼顧客旅程地圖重要</h2>
+<p>為什麼我們要花時間去畫這張地圖？因為我們需要了解客人們：</p>
+<ul>
+<li>他們如何認識你的品牌？</li>
+<li>他們在購買過程中的真實想法是什麼？</li>
+<li>他們在什麼地方感覺開心？什麼地方又感到困惑？</li>
+</ul>
+<p>如果不清楚這些事情，行銷策略可能會偏離，甚至完全偏離顧客真正想要的東西。</p>
+<p>比方說，你花大錢做了台北捷運車站廣告，但你的客群其實居住在中南部居多，真正讓顧客決定購買的因素，是線上廣告推播、朋友的口碑推薦。</p>
+<p>你的捷運廣告，根本不是顧客旅程中的有效接觸點。那麼捷運廣告的錢是不是其實可以省下來？</p>
+<p>透過顧客旅程地圖，我們能更準確地調整資源和策略，讓顧客一步步走向品牌。</p>
+<h2 id="mcetoc_1jubtqgcu77" data-heading="顧客旅程地圖怎麼做">顧客旅程地圖怎麼做</h2>
+<p>比較少人提到的是，顧客旅程地圖分為兩種，理想中的顧客旅程地圖，以及實際的顧客旅程地圖。</p>
+<h3 id="mcetoc_1jubtqgcu78" data-heading="理想中的顧客旅程地圖：行銷策略檢視">理想中的顧客旅程地圖：行銷策略檢視</h3>
+<p>首先，可以先從「理想中的顧客旅程地圖」開始，用來檢視自己現有的行銷策略是否完整。</p>
+<ol>
+<li>設定好顧客輪廓。</li>
+<li>將你目前的行銷策略、廣告、網站、門市等接觸點列出來。</li>
+<li>思考每個行銷策略的目的，填入各階段中。例如電視廣告是為了讓更多人「認知」到品牌、 Dcard 論壇口碑是為了在「考慮」階段的客人能搜尋到。</li>
+</ol>
+<p>填完後，就能夠攤開來檢視從「認知→考慮→購買→回饋」的每一個階段：</p>
+<ul>
+<li>在認知階段，有做足夠的曝光嗎？</li>
+<li>在考慮階段，提供了足夠的評估資訊嗎？</li>
+<li>在使用階段，客人對產品本身滿意嗎？</li>
+<li>在購買階段，購買流程是否順暢？</li>
+<li>在回購階段，是否有提供讓顧客再回頭的誘因？</li>
+</ul>
+<p>透過這樣的整理，很容易就能看到哪些地方資源充足，哪些地方還需要補強。</p>
+<p>這張理想的顧客旅程地圖，就像行銷策略自我檢視的指引，可以幫助我們更有效率地調整方向。</p>
+<h3 id="mcetoc_1jubtqgcu79" data-heading="實際的顧客旅程地圖：傾聽顧客的真實聲音">實際的顧客旅程地圖：傾聽顧客的真實聲音</h3>
+<p>理想是一回事，真實狀況往往是另外一回事。 你理想中的顧客旅程地圖，可能跟顧客真實的感受大不相同。</p>
+<p>實際的顧客旅程地圖，必須透過訪談、問卷或直接跟顧客交流，了解他們真實的購買經驗。記錄他們的行為、情緒變化、關鍵時刻與重要接觸點。</p>
+<p>最後可以比對理想與實際的兩張圖，找到差異與不足的地方。</p>
+<p>或許品牌想強調的是「信任感」，可是實際上，顧客在購買前還是覺得有點不安。</p>
+<p>或許你主要資源都放在線上廣告上，結果客人決定購買的原因，卻都是因為門市店員講解得很好。</p>
+<p>這就代表你在網路廣告上的資源，可能需要重新調整，門市的服務反而是應該更加強化的關鍵點。</p>
+<p>透過訪談或其他方式，將實際顧客的感受一一記錄下來，你可能會發現：</p>
+<ul>
+<li>某些顧客旅程路徑，更容易培養出忠誠顧客。</li>
+<li>某些路徑，則容易讓顧客感到困惑，甚至流失。</li>
+</ul>
+<p>透過這些真實的資料，你才能真正知道你該往哪裡調整資源。</p>
+<h2 id="mcetoc_1jubtqgcu7a" data-heading="畫顧客旅程地圖的注意事項">畫顧客旅程地圖的注意事項</h2>
+<p>給準備開始畫顧客旅程地圖的你，幾個小提醒：</p>
+<h3 id="mcetoc_1jubtqgcu7b" data-heading="**理想地圖、真實地圖都要畫**"><strong>理想地圖、真實地圖都要畫</strong></h3>
+<p>這兩種地圖的用途完全不同，前者用來檢視策略，後者用來傾聽顧客真實感受。尤其真實顧客旅程圖一定要從真實顧客的聲音與回饋開始，不能只坐在辦公室想像。</p>
+<h3 id="mcetoc_1jubtqgcu7c" data-heading="**定期更新地圖**"><strong>定期更新地圖</strong></h3>
+<p>隨著行銷策略調整，顧客的旅程可能會有所改變，建議每半年到一年重新檢視、更新一次。</p>
+<h3 id="mcetoc_1jubtqgcu7d" data-heading="**找出顧客「峰值體驗」**"><strong>找出顧客「峰值體驗」</strong></h3>
+<p>從顧客旅程中，找到客人感受最好的關鍵時刻，並且想辦法持續放大這些體驗，就有機會讓顧客更願意推薦與回購。</p>
+<h2 id="mcetoc_1jubtqgcu7e" data-heading="結語：透過顧客旅程地圖，檢視品牌跟客人的互動">結語：透過顧客旅程地圖，檢視品牌跟客人的互動</h2>
+<p>畫顧客旅程地圖看起來不難，不過當你實際著手去做，會發現它能夠提供比預期更多的洞察，幫助你更了解客人，做出更有效益的資源分配。</p>
+<p>這是一個不論是中小型企業還是大型品牌，都適用的框架。如果你的品牌還沒有這張地圖，不如現在就試試看吧！</p>
+            ]]>
+        </content>
+    </entry>
+</feed>
