@@ -1240,20 +1240,18 @@ textarea {
 }
 @media all and (min-width: 56.25em) {
   .hero__image-wrapper {
-    height: var(--hero-height);
+    height: auto;
   }
 }
 .hero__image-wrapper img {
   border-radius: inherit;
   display: block;
-  height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  height: auto;
   width: 100%;
 }
 @media all and (min-width: 56.25em) {
   .hero__image-wrapper img {
-    height: var(--hero-height);
+    height: auto;
   }
 }
 .hero__image > figcaption {
@@ -1283,25 +1281,25 @@ textarea {
   max-width: var(--entry-width);
 }
 .feed__image {
+  align-self: flex-start;
   background: var(--lighter);
   border-radius: calc(var(--border-radius) * 4);
   flex-shrink: 0;
-  height: 100%;
+  height: auto;
   margin: 0;
-  width: 100%;
+  max-width: 100%;
+  width: var(--feed-image-size);
 }
 @media all and (min-width: 37.5em) {
   .feed__image {
-    height: calc(var(--feed-image-size) + 4vw);
-    width: calc(var(--feed-image-size) + 4vw);
+    height: auto;
+    width: var(--feed-image-size);
   }
 }
 .feed__image > img {
   border-radius: inherit;
-  display: inline-block;
-  height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  display: block;
+  height: auto;
   width: 100%;
 }
 .feed__image--wide {
