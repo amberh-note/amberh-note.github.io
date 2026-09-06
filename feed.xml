@@ -3,7 +3,7 @@
     <title>AH策略洞察工坊</title>
     <link href="https://amberh-note.github.io/feed.xml" rel="self" />
     <link href="https://amberh-note.github.io" />
-    <updated>2026-09-06T13:55:12+08:00</updated>
+    <updated>2026-09-06T13:59:15+08:00</updated>
     <author>
         <name>Amber Hsiao</name>
     </author>
@@ -23,15 +23,17 @@
             <summary type="html">
                 <![CDATA[
                         <img src="https://amberh-note.github.io/media/posts/61/GhostWen-Zhang-Feng-Mian.jpg" alt="" />
-                    最近正在看訂閱的李慕約 AI 【2026 生成式 AI 年會】影片，想學習的方向是，非工程師如何應用 AI 於工作效率化、組織改革上。目前先看完了三場，有一個感觸是，重點其實不是用什麼AI、AI 能做什麼，而是我們準備好讓 AI 理解一切了嗎 陳泰呈 Jackle | 把整間公司變成上下文 Jackle 講了個觀察。他說公司的會議記錄、LINE 對話、客服通話，這些東西不能「記完就封存」，而是要讓這些變成 AI 理解公司怎麼運作的關鍵素材。 這部分完全說中我目前的狀況，每次開完會，Gemini 自動生成的會議記錄就被丟進某個資料夾，之後沒人會翻出來看。 Jackle 指出的應用方向是，如果把這些東西丟給 AI，它產出的不只是摘要，還能自動抓出下一步任務是什麼、比較不同會議之間有沒有衝突、追蹤 PDCA 進度。 例如，團隊 A 的會議決定「6 月底前完成 X 方案」，同一個禮拜團隊 B 卻說「X 方案延後到 8 月」。通常這種衝突到月底才會爆出來。但如果 AI 系統自動掃過會議記錄，衝突可能一兩天就被標出來。 換個角度看，會議記錄其實可以變成公司的「上下文資料庫」。每一筆記錄都有機會幫 AI 更深入理解公司的決策脈絡。 Leo |&hellip;
+                    <p><!-- obsidian --></p>
+<p>最近正在看訂閱的李慕約 AI 【2026 生成式 AI 年會】影片，想學習的方向是，非工程師如何應用 AI 於工作效率化、組織改革上。目前先看完了三場，有一個感觸是，重點其實不是用什麼AI、AI 能做什麼，而是我們準備好讓 AI 理解一切了嗎？</p>
+
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                     <p><img src="https://amberh-note.github.io/media/posts/61/GhostWen-Zhang-Feng-Mian.jpg" class="type:primaryImage" alt="" /></p>
                 <p><!-- obsidian --></p>
-<p>最近正在看訂閱的李慕約 AI 【2026 生成式 AI 年會】影片，想學習的方向是，非工程師如何應用 AI 於工作效率化、組織改革上。目前先看完了三場，有一個感觸是，重點其實不是用什麼AI、AI 能做什麼，而是我們準備好讓 AI 理解一切了嗎</p>
-<hr>
+<p>最近正在看訂閱的李慕約 AI 【2026 生成式 AI 年會】影片，想學習的方向是，非工程師如何應用 AI 於工作效率化、組織改革上。目前先看完了三場，有一個感觸是，重點其實不是用什麼AI、AI 能做什麼，而是我們準備好讓 AI 理解一切了嗎？</p>
+
 <h2 data-heading="第一個發現：準備好能讓 AI 理解公司運作的素材">第一個發現：準備好能讓 AI 理解公司運作的素材</h2>
 <p><strong>陳泰呈 Jackle | 把整間公司變成上下文</strong></p>
 <p>Jackle 講了個觀察。他說公司的會議記錄、LINE 對話、客服通話，這些東西不能「記完就封存」，而是要讓這些變成 AI 理解公司怎麼運作的關鍵素材。</p>
